@@ -1,5 +1,5 @@
-🚀 Maximun-Ai | Core Framework & Ecosystem
-Espacio oficial dedicado a la investigación, desarrollo, migración y consolidación de infraestructuras avanzadas y soluciones funcionales del ecosistema Maximun-Ai.
+🚀 Maximun-Ai | Open Source Edge AI Portfolio
+Portafolio personal no comercial dedicado a investigación y proyectos abiertos de software, Edge AI, domótica y computación de bajo consumo.
 
 🔬 Enfoque Tecnológico
 Domótica Impulsada por IA: Integración de modelos inteligentes para la automatización, control y monitoreo de entornos residenciales e industriales.
@@ -14,7 +14,7 @@ Hosting & CDN: GitHub Pages
 Dominio Principal:maximun-ai.github.io
 📌 Contacto Institucional y Redes
 🌐 Sitio Web Principal: maximun-ai.git.io
-🏢 Organización en GitHub: github.com/Maximun-Ai
+👤 Perfil de desarrollo: github.com/Maximun-Ai
 💼 LinkedIn: Maximun-AI en LinkedIn
 💬 Consultas e Información :MAXIMUN-360@PROTON.ME
 ✉️ Correo Electrónico: MAXIMUN-360@PROTON.ME
