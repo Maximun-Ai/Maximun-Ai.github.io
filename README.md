@@ -13,7 +13,7 @@ Módulos Edge & IA	Integración de servicios, modelos y automatizaciones.	🟡 E
 Hosting & CDN: GitHub Pages
 Dominio Principal:maximun-ai.github.io
 📌 Contacto Institucional y Redes
-🌐 Sitio Web Principal: maximun-ai.git.io
+🌐 Sitio Web Principal: maximun-ai.github.io
 👤 Perfil de desarrollo: github.com/Maximun-Ai
 💼 LinkedIn: Maximun-AI en LinkedIn
 💬 Consultas e Información :MAXIMUN-360@PROTON.ME
