@@ -23,3 +23,8 @@ Los repositorios se comparten para aprendizaje, investigación y colaboración t
 
 ☕ Donaciones / Sponsoring vía PayPal: paypal.me/Macarrone
 Maximun-Ai • Domótica con IA • Computación en el Borde • Arquitecturas HRM
+
+
+## Palabras clave para búsqueda
+
+Portafolio de IA local, edge computing, automatización offline-first, domótica, Raspberry Pi, modelos locales y arquitecturas de razonamiento jerárquico.
